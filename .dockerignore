@@ -1,0 +1,19 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data and secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Version control, editor files, and test/build artifacts
+.git/
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
