@@ -173,7 +173,7 @@ PAGE = r"""<!doctype html>
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Campus Cash — Student Expense Tracker</title>
+	<title>Student Expense Tracker:v1.0</title>
 	<style>
 		:root { color-scheme: light; --ink:#17251f; --muted:#75817b; --line:#e7ece8; --green:#237657; --mint:#e8f4ed; --paper:#f5f7f5; }
 		* { box-sizing:border-box; }
